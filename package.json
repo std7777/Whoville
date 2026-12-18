@@ -1,0 +1,30 @@
+{
+  "name": "whoville",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "dev": "vite build && node --env-file-if-exists=.env server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.562.0",
+    "@fontsource-variable/nunito": "^5.2.0",
+    "@fontsource-variable/fredoka": "^5.2.0",
+    "web-push": "^3.6.7",
+    "nodemailer": "^8.0.0",
+    "luxon": "^3.7.2",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0",
+    "prettier": "^3.7.0"
+  }
+}

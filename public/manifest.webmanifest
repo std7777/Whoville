@@ -1,0 +1,9 @@
+{
+  "name": "Whoville Secret Santa",
+  "short_name": "Whoville",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#123f32",
+  "theme_color": "#123f32",
+  "icons": [{ "src": "/art/12.webp", "sizes": "220x220", "type": "image/webp" }]
+}
